@@ -1,1 +1,1 @@
-Uncomment sliders, run the program, and hit "toggle graphics" to see image processing.
+Uncomment the slider code, run the program, and hit "toggle graphics" to see what we are not doing to the image. 
