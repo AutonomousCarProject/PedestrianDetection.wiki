@@ -1,0 +1,1 @@
+Uncomment sliders, run the program, and hit "toggle graphics" to see image processing.
